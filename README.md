@@ -4,11 +4,14 @@
 <p align="center" style="font-size: 1.25em; font-weight: bold; margin-top: 8px;">I'm a Youtube and Minecraft Bedrock Addon Developer</p>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=PnTMC&style=flat-square&label=Profile+Views" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=PnTMC&style=for-the-badge&label=Profile+Views" alt="Profile Views" />
 </div>
 
 ### Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.com/invite/Ngc96hZs4w) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@pntmcvietnam) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com//@PnTMCvn) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pntmcvn@gmail.com) 
+<a href="https://discord.gg/Ngc96hZs4w"><img src="https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white" height="50" /></a>
+<a href="https://tiktok.com/@pntmcvietnam"><img src="https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white" height="50" /></a>
+<a href="https://youtube.com/@PnTMCvn"><img src="https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white" height="50" /></a>
+<a href="mailto:pntmcvn@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" height="50" /></a>
 
 ### Tech Stack:
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
